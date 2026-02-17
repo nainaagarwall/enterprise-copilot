@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+
+# Docker
+*.log
+docker-data/
+ollama/
+*.db
+
+# ML / Embeddings / Vector DB
+*.faiss
+*.pkl
+*.bin
+*.pt
+*.model
+embeddings/
+vector_store/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs (optional — recommended)
+data/documents/*
+!data/documents/.keep
